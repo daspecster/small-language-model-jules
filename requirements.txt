@@ -1,0 +1,5 @@
+torch
+tensorboard
+streamlit
+pytest
+requests
